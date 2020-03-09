@@ -4,22 +4,28 @@ Once you have installed and activated the [wp-ispconfig3](https://github.com/ole
 
 The below screenshot shows the Webspace product shipped with its plugin
 
-![wc-product-webspace](images/wc-product-webspace.png)
+![](images/wc-product-webspace.png)
 
 ### Order Frontend
 
 WooCommerce Orders with such products allow frontend users to communicate with ISPConfig
 
-![wc-product-frontend-order](images/wc-product-frontend-order.png)
+![](images/wc-product-frontend-order.png)
 
 ### Cart Frontend
 
-Once the frontend user properly enters the required information (E.g. domain part for Webspace product) and placed the order
+Once the frontend user properly enters the required information (E.g. domain part for Webspace product) and placed the order it is marked as recurring invoice.
 
-![wc-product-frontend-cart](images/wc-product-frontend-cart.png)
-
-This order is marked as recurring order and invoices will be triggered every year/month (dependent on users choice)
+![](images/wc-product-frontend-cart.png)
 
 ### WC Order Backend (Invoice metabox)
 
-![wc-order-invoicebox](images/wc-order-invoicebox.png)
+The invoice metabox (accessible through WooCommerce Order backend) shows the payment interval and the recipent address for the scheduler.
+
+![](images/wc-order-invoicebox.png)
+
+### Settings
+
+Please make sure the related settings are properly configured for the scheduler.
+
+![](images/wc-invoice-pdf-settings-scheduler.png)
